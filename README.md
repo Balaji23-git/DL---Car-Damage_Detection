@@ -98,7 +98,7 @@ project/
 │   └── test/
 │
 └── notebooks/
-
+```
 ---
 
 # 🖼️ Example Predictions
@@ -153,5 +153,3 @@ Using pretrained features from ResNet50 helped the model learn vehicle damage pa
 # 👨‍💻 Author
 
 Developed as a Deep Learning & Computer Vision project focused on practical AI deployment.
-
-```
